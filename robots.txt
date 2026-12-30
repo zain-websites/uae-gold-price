@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://uae-gold-price.pages.dev/sitemap.xml
